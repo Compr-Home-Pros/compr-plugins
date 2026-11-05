@@ -1,0 +1,33 @@
+{
+  "name": "compr",
+  "version": "1.0.0",
+  "description": "Underwrite a US single-family property by address: comps-based ARV, a photo condition grade, a rehab budget and a max offer across six exit strategies, in under 60 seconds.",
+  "author": { "name": "Compr", "email": "support@thecompr.ai", "url": "https://thecompr.ai" },
+  "homepage": "https://thecompr.ai/docs/mcp",
+  "repository": "https://github.com/Compr-Home-Pros/compr-plugins",
+  "license": "MIT",
+  "keywords": ["real-estate", "underwriting", "wholesaling", "comps", "arv", "rehab", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Compr",
+    "shortDescription": "Underwrite deals by address",
+    "longDescription": "Compr turns a property address into a full underwrite: comparable sales and an after-repair value with a range, a condition grade read from the photos, a rehab budget, and a maximum offer across six exit strategies (wholesale, novation, listing, rehab and flip, rental, BRRRR), with a confidence score, review flags and a shareable report. Ask for an address and get numbers you can act on in under 60 seconds. Search your team's past reports and open any of them. Built for wholesalers, flippers, cash buyers, lenders, agents and property managers. Requires a Compr workspace on a paid plan.",
+    "developerName": "Compr",
+    "category": "Business & Operations",
+    "websiteURL": "https://thecompr.ai",
+    "privacyPolicyURL": "https://thecompr.ai/privacy",
+    "termsOfServiceURL": "https://thecompr.ai/terms",
+    "supportURL": "https://thecompr.ai/support",
+    "defaultPrompt": "Underwrite 4100 Carl St, Dallas, TX 75210",
+    "brandColor": "#0B5FFF",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "capabilities": ["tools"],
+    "starterPrompts": [
+      "Underwrite 4100 Carl St, Dallas, TX 75210",
+      "Does $95,000 work for 218 Linden Ave, Cleveland OH 44108? Show the max offer per exit.",
+      "Find my team's reports in zip 64108 and open the newest one"
+    ]
+  }
+}

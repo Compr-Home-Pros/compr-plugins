@@ -1,0 +1,22 @@
+{
+  "name": "compr",
+  "owner": { "name": "Compr", "email": "support@thecompr.ai", "url": "https://thecompr.ai" },
+  "metadata": {
+    "description": "Compr plugins: real estate underwriting by address for Claude, Codex, ChatGPT and Cursor.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "compr",
+      "source": "./compr",
+      "description": "Underwrite a US single-family property by address: comps-based ARV, a photo condition grade, a rehab budget and a max offer across six exit strategies, in under 60 seconds.",
+      "version": "1.0.0",
+      "author": { "name": "Compr", "email": "support@thecompr.ai", "url": "https://thecompr.ai" },
+      "homepage": "https://thecompr.ai/docs/mcp",
+      "repository": "https://github.com/Compr-Home-Pros/compr-plugins",
+      "license": "MIT",
+      "keywords": ["real-estate", "underwriting", "wholesaling", "comps", "arv", "rehab", "mcp"],
+      "category": "productivity"
+    }
+  ]
+}

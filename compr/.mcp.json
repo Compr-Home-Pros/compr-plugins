@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "compr": {
+      "type": "http",
+      "url": "https://thecompr.ai/api/mcp"
+    }
+  }
+}
