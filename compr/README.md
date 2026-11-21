@@ -1,14 +1,17 @@
 # Compr plugin
 
-Underwrite a US single-family property by address from Claude, Codex, ChatGPT or Cursor.
-Compr pulls comparable sales, grades the condition from the photos, prices the rehab and
-returns a maximum offer across six exit strategies (wholesale, novation, listing, rehab and
-flip, rental, BRRRR) with a confidence score, review flags and a shareable report. Most runs
-finish in under 60 seconds.
+Underwrite a US single-family property by address. Compr pulls comparable sales,
+grades the condition from the photos, prices the rehab, and returns a maximum
+offer with offer math across exit strategies (wholesale, novation, listing,
+rehab and flip, rental, BRRRR), plus a confidence score, review flags, and a
+shareable report. Most runs finish in under 60 seconds.
 
-The plugin is a thin wrapper around the Compr MCP server at `https://thecompr.ai/api/mcp`.
-It ships no code of its own: one remote server, three skills that tell the assistant when and
-how to use it.
+ARV is not a feeling.
+
+This plugin is a thin wrapper around the hosted Compr MCP server at
+`https://thecompr.ai/api/mcp`. It ships no server code and no credentials.
+One remote server, plus three skills that tell the assistant when and how
+to use it.
 
 ## Tools
 
@@ -27,22 +30,43 @@ how to use it.
 /plugin install compr@compr
 ```
 
-**claude.ai and Claude Desktop**: Settings, Connectors, Add custom connector, paste
-`https://thecompr.ai/api/mcp`, sign in.
+**Cursor**: install from the Cursor Marketplace once the listing is approved,
+or copy `.mcp.json` into your project or user MCP settings.
 
-**ChatGPT**: Settings, Connectors, Developer mode, Create, paste the same URL with OAuth.
+**Grok Build**: once the plugin is in the catalog, run
 
-**Cursor**: copy `.mcp.json` into your project or user MCP settings, or use the one-click
-link on https://thecompr.ai/docs/mcp.
+```
+grok plugin install compr --trust
+```
 
-Sign in with your Compr account when prompted. Any paid Compr plan works; the connection is
-scoped to your workspace and every run bills to it exactly like a dashboard run.
+or browse `/marketplace` and install `compr`.
+
+**Any other MCP client**: add `https://thecompr.ai/api/mcp` as a custom
+connector (remote Streamable HTTP), then sign in with your Compr account.
+
+The connection is scoped to your workspace. Each new underwrite counts
+against the same monthly quota as a dashboard run.
+
+## Auth and network
+
+Sign in with your Compr account through OAuth. Scopes: `underwrite:read`,
+`underwrite:write`. No API key is stored in this repository.
+
+Network endpoints this plugin calls:
+
+- `https://thecompr.ai/api/mcp` - hosted MCP server (Streamable HTTP)
+- `https://thecompr.ai/.well-known/oauth-protected-resource`
+- `https://thecompr.ai/.well-known/oauth-authorization-server`
+- `https://thecompr.ai/oauth/authorize`
+- `https://thecompr.ai/api/oauth/token`
+- `https://thecompr.ai/api/oauth/register`
 
 ## Links
 
 - Documentation: https://thecompr.ai/docs/mcp
 - Privacy: https://thecompr.ai/privacy
 - Support: https://thecompr.ai/support or support@thecompr.ai
+- Website: https://thecompr.ai
 
 ## License
 

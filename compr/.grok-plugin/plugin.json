@@ -1,0 +1,13 @@
+{
+  "name": "compr",
+  "version": "1.0.0",
+  "description": "Underwrite a US single-family property by address: comps-based ARV, a photo condition grade, a rehab budget and a max offer with offer math across six exit strategies, in under 60 seconds.",
+  "author": {
+    "name": "Compr",
+    "url": "https://thecompr.ai"
+  },
+  "homepage": "https://thecompr.ai/docs/mcp",
+  "repository": "https://github.com/Compr-Home-Pros/compr-plugins",
+  "license": "MIT",
+  "keywords": ["compr", "thecompr", "thecompr.ai", "compr underwrite", "compr arv"]
+}

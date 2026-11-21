@@ -2,7 +2,7 @@
   "name": "compr",
   "owner": { "name": "Compr", "email": "support@thecompr.ai", "url": "https://thecompr.ai" },
   "metadata": {
-    "description": "Compr plugins: real estate underwriting by address for Claude, Codex, ChatGPT and Cursor.",
+    "description": "Compr plugins: underwrite a US single-family property by address.",
     "version": "1.0.0"
   },
   "plugins": [
