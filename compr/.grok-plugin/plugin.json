@@ -1,6 +1,6 @@
 {
   "name": "compr",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Underwrite a US single-family property by address: comps-based ARV, a photo condition grade, a rehab budget and a max offer with offer math across six exit strategies, in under 60 seconds.",
   "author": {
     "name": "Compr",
